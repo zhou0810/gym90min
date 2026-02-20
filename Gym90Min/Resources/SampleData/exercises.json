@@ -1,0 +1,56 @@
+[
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567801",
+        "name": "Jumping Jacks",
+        "category": "conditioning",
+        "imageName": "figure.jumprope",
+        "description": "Full body warm-up exercise. Stand with feet together, jump while spreading arms and legs wide, then return to starting position. Keep a steady rhythm.",
+        "duration": 30,
+        "sets": 3
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567802",
+        "name": "Burpees",
+        "category": "conditioning",
+        "imageName": "figure.highintensity.intervaltraining",
+        "description": "Drop to a push-up position, perform a push-up, jump your feet forward toward your hands, and leap up with arms overhead. Repeat at a challenging but sustainable pace.",
+        "duration": 30,
+        "sets": 3
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567803",
+        "name": "Hip Circles",
+        "category": "hipWork",
+        "imageName": "figure.flexibility",
+        "description": "Stand on one leg and rotate the other leg in large circles to open up the hip joint. Perform 15 seconds clockwise, then 15 seconds counterclockwise. Switch legs between sets.",
+        "duration": 30,
+        "sets": 2
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567804",
+        "name": "Clamshells",
+        "category": "hipWork",
+        "imageName": "figure.pilates",
+        "description": "Lie on your side with knees bent at 45 degrees. Keep feet together and slowly lift the top knee as high as you can without rotating your pelvis. Lower back down with control.",
+        "duration": 30,
+        "sets": 3
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567805",
+        "name": "Plank Hold",
+        "category": "coreWork",
+        "imageName": "figure.core.training",
+        "description": "Hold a forearm plank position with your body in a straight line from head to heels. Engage your core, squeeze your glutes, and breathe steadily. Do not let your hips sag or pike up.",
+        "duration": 45,
+        "sets": 3
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567806",
+        "name": "Dead Bug",
+        "category": "coreWork",
+        "imageName": "figure.core.training",
+        "description": "Lie on your back with arms extended toward the ceiling and knees bent at 90 degrees. Slowly extend the opposite arm and leg toward the floor while keeping your lower back pressed flat. Return and alternate sides.",
+        "duration": 30,
+        "sets": 3
+    }
+]
