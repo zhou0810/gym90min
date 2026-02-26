@@ -1,56 +1,112 @@
 [
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567801",
-        "name": "Jumping Jacks",
+        "name": "Brace March",
         "category": "conditioning",
-        "imageName": "figure.jumprope",
-        "description": "Full body warm-up exercise. Stand with feet together, jump while spreading arms and legs wide, then return to starting position. Keep a steady rhythm.",
+        "imageName": "figure.walk",
+        "description": "Lie on your back with knees bent and feet flat on the floor. Engage your core by bracing your abdominals. Slowly lift one knee toward your chest, then lower it and repeat with the other leg in a marching motion. Keep your pelvis stable throughout.",
         "duration": 30,
-        "sets": 3
+        "sets": 3,
+        "videoID": "TMwrdWspnPw"
     },
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567802",
-        "name": "Burpees",
+        "name": "Brace Bent Knee Fallout",
         "category": "conditioning",
-        "imageName": "figure.highintensity.intervaltraining",
-        "description": "Drop to a push-up position, perform a push-up, jump your feet forward toward your hands, and leap up with arms overhead. Repeat at a challenging but sustainable pace.",
+        "imageName": "figure.pilates",
+        "description": "Lie on your back with knees bent and feet flat. Brace your core and slowly let one knee fall out to the side toward the floor, then bring it back to the starting position. Alternate sides while keeping your pelvis and lower back stable.",
         "duration": 30,
-        "sets": 3
+        "sets": 3,
+        "videoID": "IUjqLwlhc0g"
     },
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567803",
-        "name": "Hip Circles",
-        "category": "hipWork",
-        "imageName": "figure.flexibility",
-        "description": "Stand on one leg and rotate the other leg in large circles to open up the hip joint. Perform 15 seconds clockwise, then 15 seconds counterclockwise. Switch legs between sets.",
+        "name": "Supine Straight Leg Raise - Left",
+        "category": "conditioning",
+        "imageName": "figure.strengthtraining.functional",
+        "description": "Lie on your back with legs straight. Brace your core and slowly raise your left leg to about 60 degrees while keeping the knee straight. Lower the leg back down with control. Keep your lower back pressed into the floor.",
         "duration": 30,
-        "sets": 2
+        "sets": 3,
+        "videoID": "Ka19yzAlIGY"
     },
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567804",
-        "name": "Clamshells",
-        "category": "hipWork",
-        "imageName": "figure.pilates",
-        "description": "Lie on your side with knees bent at 45 degrees. Keep feet together and slowly lift the top knee as high as you can without rotating your pelvis. Lower back down with control.",
+        "name": "Supine Straight Leg Raise - Right",
+        "category": "conditioning",
+        "imageName": "figure.strengthtraining.functional",
+        "description": "Lie on your back with legs straight. Brace your core and slowly raise your right leg to about 60 degrees while keeping the knee straight. Lower the leg back down with control. Keep your lower back pressed into the floor.",
         "duration": 30,
-        "sets": 3
+        "sets": 3,
+        "videoID": "Ka19yzAlIGY"
     },
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567805",
-        "name": "Plank Hold",
-        "category": "coreWork",
-        "imageName": "figure.core.training",
-        "description": "Hold a forearm plank position with your body in a straight line from head to heels. Engage your core, squeeze your glutes, and breathe steadily. Do not let your hips sag or pike up.",
-        "duration": 45,
-        "sets": 3
+        "name": "Sidelying Hip Abduction",
+        "category": "hipWork",
+        "imageName": "figure.pilates",
+        "description": "Lie on your side with both legs straight and your body in a straight line. Slowly lift the top leg toward the ceiling, keeping your toes pointed forward and not rotating your hip. Hold briefly at the top, then lower with control.",
+        "duration": 30,
+        "sets": 3,
+        "videoID": "EwBJKBa4PKU"
     },
     {
         "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567806",
+        "name": "Prone Hip Extension",
+        "category": "hipWork",
+        "imageName": "figure.flexibility",
+        "description": "Lie face down with legs straight. Squeeze your glute and lift one leg straight up off the floor without bending the knee. Hold briefly at the top, then lower slowly. Keep your hips pressed into the floor throughout.",
+        "duration": 30,
+        "sets": 3,
+        "videoID": "kxmIfSC9aUk"
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567807",
+        "name": "Bridge",
+        "category": "hipWork",
+        "imageName": "figure.core.training",
+        "description": "Lie on your back with knees bent and feet flat on the floor, hip-width apart. Squeeze your glutes and lift your hips toward the ceiling until your body forms a straight line from shoulders to knees. Hold briefly, then lower with control.",
+        "duration": 30,
+        "sets": 3,
+        "videoID": "ytvP0oUDKYw"
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567808",
+        "name": "Ankle Resisted Lateral Band Walk",
+        "category": "hipWork",
+        "imageName": "figure.walk",
+        "description": "Place a resistance band around your ankles. Stand with feet hip-width apart in a slight squat position. Take small, controlled steps to the side while maintaining tension on the band. Keep your core engaged and do not let your knees cave in.",
+        "duration": 45,
+        "sets": 3,
+        "videoID": "H8jTfWZWAfs"
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567809",
+        "name": "Strap Hamstring Stretch",
+        "category": "coreWork",
+        "imageName": "figure.flexibility",
+        "description": "Lie on your back and loop a strap or towel around the ball of one foot. Keep the leg straight and gently pull it toward you until you feel a comfortable stretch in the back of your thigh. Hold the stretch and breathe deeply. Switch legs between sets.",
+        "duration": 30,
+        "sets": 3,
+        "videoID": "Il1L75v6gq0"
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567810",
         "name": "Dead Bug",
         "category": "coreWork",
         "imageName": "figure.core.training",
-        "description": "Lie on your back with arms extended toward the ceiling and knees bent at 90 degrees. Slowly extend the opposite arm and leg toward the floor while keeping your lower back pressed flat. Return and alternate sides.",
+        "description": "Lie on your back with arms extended toward the ceiling and knees bent at 90 degrees. Slowly extend the opposite arm and leg toward the floor while keeping your lower back pressed flat against the ground. Return to the start and alternate sides.",
         "duration": 30,
-        "sets": 3
+        "sets": 3,
+        "videoID": "CYhpfWWhQSA"
+    },
+    {
+        "id": "A1B2C3D4-E5F6-7890-ABCD-EF1234567811",
+        "name": "Prone Press Up",
+        "category": "coreWork",
+        "imageName": "figure.strengthtraining.functional",
+        "description": "Lie face down with your hands placed by your shoulders. Press your upper body up by straightening your arms while keeping your hips and legs on the floor. This extends your lower back. Hold briefly at the top, then lower slowly.",
+        "duration": 30,
+        "sets": 3,
+        "videoID": "UqSP7ZrHxRE"
     }
 ]

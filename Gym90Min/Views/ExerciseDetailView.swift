@@ -47,6 +47,53 @@ struct ExerciseDetailView: View {
                 .background(Color(.systemGray6))
                 .clipShape(RoundedRectangle(cornerRadius: 14))
 
+                // Video instruction
+                if let videoID = exercise.videoID {
+                    VStack(alignment: .leading, spacing: 12) {
+                        Label("Video Instruction", systemImage: "play.rectangle.fill")
+                            .font(.headline)
+
+                        Button {
+                            if let url = URL(string: "https://www.youtube.com/watch?v=\(videoID)") {
+                                UIApplication.shared.open(url)
+                            }
+                        } label: {
+                            ZStack {
+                                AsyncImage(url: URL(string: "https://img.youtube.com/vi/\(videoID)/hqdefault.jpg")) { image in
+                                    image
+                                        .resizable()
+                                        .aspectRatio(16/9, contentMode: .fit)
+                                } placeholder: {
+                                    Rectangle()
+                                        .fill(Color.black)
+                                        .aspectRatio(16/9, contentMode: .fit)
+                                        .overlay(ProgressView().tint(.white))
+                                }
+
+                                // Play button overlay
+                                Circle()
+                                    .fill(.black.opacity(0.6))
+                                    .frame(width: 60, height: 60)
+                                    .overlay(
+                                        Image(systemName: "play.fill")
+                                            .font(.title2)
+                                            .foregroundColor(.white)
+                                            .offset(x: 2)
+                                    )
+                            }
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                        }
+
+                        Text("Tap to watch on YouTube")
+                            .font(.caption)
+                            .foregroundColor(.secondary)
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                    .background(Color(.systemGray6))
+                    .clipShape(RoundedRectangle(cornerRadius: 14))
+                }
+
                 // Description
                 VStack(alignment: .leading, spacing: 8) {
                     Text("How to Perform")

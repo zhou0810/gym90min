@@ -71,7 +71,10 @@ struct ConditioningView: View {
                 .foregroundColor(.primary)
 
             ForEach(exercises) { exercise in
-                exerciseCard(exercise)
+                NavigationLink(destination: ExerciseDetailView(exercise: exercise)) {
+                    exerciseCard(exercise)
+                }
+                .buttonStyle(.plain)
             }
         }
     }
@@ -96,6 +99,12 @@ struct ConditioningView: View {
             }
 
             Spacer()
+
+            if exercise.videoID != nil {
+                Image(systemName: "play.circle.fill")
+                    .font(.title3)
+                    .foregroundColor(.teal)
+            }
 
             Text(exercise.totalDuration)
                 .font(.caption)

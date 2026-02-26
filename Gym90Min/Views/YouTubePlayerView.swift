@@ -29,45 +29,8 @@ struct YouTubePlayerView: UIViewRepresentable {
     }
 
     private func loadVideo(in webView: WKWebView) {
-        let html = """
-        <!DOCTYPE html>
-        <html>
-        <head>
-            <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-            <style>
-                * { margin: 0; padding: 0; }
-                html, body { width: 100%; height: 100%; background: #000; overflow: hidden; }
-                #player { width: 100%; height: 100%; }
-            </style>
-        </head>
-        <body>
-            <div id="player"></div>
-            <script src="https://www.youtube.com/iframe_api"></script>
-            <script>
-                var player;
-                function onYouTubeIframeAPIReady() {
-                    player = new YT.Player('player', {
-                        videoId: '\(videoID)',
-                        playerVars: {
-                            autoplay: 1,
-                            loop: 1,
-                            playlist: '\(videoID)',
-                            playsinline: 1,
-                            controls: 1,
-                            mute: 1,
-                            rel: 0,
-                            modestbranding: 1
-                        },
-                        events: {
-                            onReady: function(e) { e.target.playVideo(); }
-                        }
-                    });
-                }
-            </script>
-        </body>
-        </html>
-        """
-        webView.loadHTMLString(html, baseURL: URL(string: "https://www.youtube.com"))
+        guard let url = URL(string: "https://www.youtube.com/embed/\(videoID)?playsinline=1&rel=0&modestbranding=1") else { return }
+        webView.load(URLRequest(url: url))
     }
 
     class Coordinator {

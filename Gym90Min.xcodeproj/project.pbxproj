@@ -7,25 +7,25 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10000000000000000000001 /* Gym90MinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001; };
-		A10000000000000000000002 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002; };
-		A10000000000000000000003 /* WorkoutPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003; };
-		A10000000000000000000004 /* MusicTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004; };
-		A10000000000000000000005 /* YouTubeVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005; };
-		A10000000000000000000006 /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006; };
-		A10000000000000000000007 /* WorkoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007; };
-		A10000000000000000000008 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008; };
-		A10000000000000000000009 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009; };
-		A10000000000000000000010 /* WorkoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010; };
-		A10000000000000000000011 /* ConditioningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011; };
-		A10000000000000000000012 /* RunningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012; };
-		A10000000000000000000013 /* ExerciseGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013; };
-		A10000000000000000000014 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014; };
-		A10000000000000000000015 /* TimerDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015; };
-		A10000000000000000000016 /* YouTubePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016; };
-		A10000000000000000000017 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017; };
-		A10000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018; };
-		A10000000000000000000019 /* exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019; };
+		A10000000000000000000001 /* Gym90MinApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* Gym90MinApp.swift */; };
+		A10000000000000000000002 /* Exercise.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Exercise.swift */; };
+		A10000000000000000000003 /* WorkoutPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* WorkoutPhase.swift */; };
+		A10000000000000000000004 /* MusicTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* MusicTrack.swift */; };
+		A10000000000000000000005 /* YouTubeVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* YouTubeVideo.swift */; };
+		A10000000000000000000006 /* WorkoutSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* WorkoutSession.swift */; };
+		A10000000000000000000007 /* WorkoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* WorkoutViewModel.swift */; };
+		A10000000000000000000008 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* AudioManager.swift */; };
+		A10000000000000000000009 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* HomeView.swift */; };
+		A10000000000000000000010 /* WorkoutContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* WorkoutContainerView.swift */; };
+		A10000000000000000000011 /* ConditioningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* ConditioningView.swift */; };
+		A10000000000000000000012 /* RunningView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* RunningView.swift */; };
+		A10000000000000000000013 /* ExerciseGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* ExerciseGalleryView.swift */; };
+		A10000000000000000000014 /* ExerciseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* ExerciseDetailView.swift */; };
+		A10000000000000000000015 /* TimerDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* TimerDisplayView.swift */; };
+		A10000000000000000000016 /* YouTubePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* YouTubePlayerView.swift */; };
+		A10000000000000000000017 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* Constants.swift */; };
+		A10000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* Assets.xcassets */; };
+		A10000000000000000000019 /* exercises.json in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* exercises.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -63,7 +63,7 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		A50000000000000000000001 /* Root */ = {
+		A50000000000000000000001 = {
 			isa = PBXGroup;
 			children = (
 				A50000000000000000000002 /* Gym90Min */,
@@ -130,20 +130,20 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		A50000000000000000000008 /* SampleData */ = {
-			isa = PBXGroup;
-			children = (
-				A20000000000000000000019 /* exercises.json */,
-			);
-			path = SampleData;
-			sourceTree = "<group>";
-		};
 		A50000000000000000000007 /* Utilities */ = {
 			isa = PBXGroup;
 			children = (
 				A20000000000000000000017 /* Constants.swift */,
 			);
 			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000008 /* SampleData */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000019 /* exercises.json */,
+			);
+			path = SampleData;
 			sourceTree = "<group>";
 		};
 		A50000000000000000000010 /* Products */ = {
@@ -197,7 +197,7 @@
 				en,
 				Base,
 			);
-			mainGroup = A50000000000000000000001 /* Root */;
+			mainGroup = A50000000000000000000001;
 			productRefGroup = A50000000000000000000010 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -304,6 +304,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y84Z25C7RJ;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Gym90Min/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -331,6 +332,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y84Z25C7RJ;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Gym90Min/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -373,7 +375,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
 	};
 	rootObject = A90000000000000000000001 /* Project object */;
 }
